@@ -28,3 +28,27 @@
 
 /* Booking enquiry page */
 .booking-wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:8%;padding:75px 10% 110px;background:#fffdf8}.booking-intro h2{font-family:"Playfair Display",serif;font-size:clamp(40px,4.5vw,60px);font-weight:500;line-height:1.1;margin:22px 0}.booking-intro h2 em{color:#a68a4e}.booking-intro>p{font-size:13px;line-height:1.9;color:#68747a}.booking-contact{display:flex;flex-direction:column;gap:12px;margin-top:35px;padding-top:22px;border-top:1px solid #e5dfd1;font-size:12px}.booking-contact a{color:#9b8147}.booking-form{background:#f5f2e9;padding:34px;border:1px solid #e7e0d1}.form-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.form-heading span{font-size:10px;font-weight:700;letter-spacing:2px;color:#9b8147}.form-heading small,.form-note{font-size:10px;color:#7b8383}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-grid label{display:flex;flex-direction:column;gap:8px;font-size:11px;font-weight:700;color:#344b55}.form-grid input,.form-grid select,.form-grid textarea{width:100%;border:1px solid #dcd5c6;background:#fffdf8;padding:13px 12px;font:12px "DM Sans",sans-serif;color:#152d3a;border-radius:0;outline-color:#b69a59}.form-grid textarea{resize:vertical}.full-field{grid-column:span 2}.form-note{line-height:1.7;margin:22px 0}.form-status{font-size:11px;line-height:1.6;color:#526b53}.contact-phone{font-size:13px;color:#68747a;margin:16px 0}.contact-phone a{color:#9b8147;font-weight:700}.contact .button{display:inline-block;margin-top:20px}@media(max-width:850px){.booking-wrap{grid-template-columns:1fr;padding:65px 7%;gap:40px}}@media(max-width:560px){.booking-form{padding:22px 17px}.form-grid{grid-template-columns:1fr}.full-field{grid-column:auto}.form-heading{align-items:flex-start;gap:12px;flex-direction:column}}
+
+
+/* JWS update: service imagery, clearer brand line and contact cards */
+.hero h1.brand-line{font-size:clamp(54px,5.7vw,82px);line-height:1.08;letter-spacing:-2.2px;max-width:720px}
+.service-grid-photo{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.service-grid-photo .service-card{padding:0;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.service-photo{width:100%;height:205px;object-fit:cover;display:block}
+.service-card-copy{padding:20px 21px 26px}
+.service-card-copy h3{margin:12px 0 9px}
+.service-card-copy p{max-width:none}
+.service-grid-photo .service-card-wide{grid-column:auto;min-height:0}
+.contact-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:32px 0 10px;max-width:850px}
+.contact-card{display:flex;flex-direction:column;gap:9px;background:#f8f5ec;border:1px solid #d8cfbb;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.contact-card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #142f4014}
+.contact-card-label{font-size:8px;letter-spacing:1.8px;color:#9b8147;font-weight:700}
+.contact-card strong{font-family:"Playfair Display",serif;font-size:clamp(16px,1.7vw,22px);font-weight:500;overflow-wrap:anywhere}
+.contact-card small{font-size:10px;color:#68747a}
+.contact-bottom a:hover{color:#9b8147}
+.canteen-image{background-image:linear-gradient(0deg,#102b3b8c,#102b3b05 55%),url("assets/kitchen-02.jpeg")}
+.gallery-subheading{font-family:"Playfair Display",serif;font-size:32px;font-weight:500;margin:65px 0 8px}
+.gallery-disclaimer{font-size:11px;color:#727d7f;margin:0 0 18px}
+.service-gallery{margin-top:0}
+@media(max-width:850px){.service-grid-photo{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero h1.brand-line{font-size:48px;letter-spacing:-1.5px}.service-grid-photo{grid-template-columns:1fr}.contact-cards{grid-template-columns:1fr}.service-photo{height:220px}}
